@@ -1,0 +1,45 @@
+{
+  "name": "lgu-canteen-pos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tablet cafeteria POS with MySQL, manual payment ledgers and thermal printing",
+  "engines": {
+    "node": ">=22.0.0 <25"
+  },
+  "scripts": {
+    "dev": "node server/index.js --dev",
+    "build": "next build --webpack",
+    "start": "node server/index.js",
+    "setup": "node scripts/setup.js",
+    "db:migrate": "node scripts/migrate.js",
+    "db:seed:demo": "node scripts/seed-demo.js",
+    "db:backup": "node scripts/backup.js",
+    "db:restore": "node scripts/restore.js",
+    "printer:setup": "node printer/setup.js",
+    "printer:start": "node printer/agent.js",
+    "test": "node --test tests/unit.test.js",
+    "test:integration": "node --test --test-concurrency=1 tests/integration.test.js",
+    "package": "node scripts/package.js"
+  },
+  "dependencies": {
+    "archiver": "8.0.0",
+    "bcryptjs": "3.0.3",
+    "connect-session-knex": "5.0.0",
+    "dotenv": "17.4.2",
+    "express": "5.2.1",
+    "express-rate-limit": "8.7.0",
+    "express-session": "1.19.0",
+    "helmet": "8.3.0",
+    "knex": "3.3.0",
+    "lucide-react": "1.44.0",
+    "mysql2": "3.24.4",
+    "next": "16.3.4",
+    "qrcode": "1.5.4",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "zod": "4.6.1"
+  },
+  "devDependencies": {
+    "supertest": "7.2.2"
+  }
+}

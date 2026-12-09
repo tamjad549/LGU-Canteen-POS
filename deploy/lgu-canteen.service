@@ -1,0 +1,18 @@
+[Unit]
+Description=LGU Canteen POS
+After=network.target mysql.service
+
+[Service]
+Type=simple
+User=lgu
+Group=lgu
+WorkingDirectory=/opt/lgu-canteen
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/node /opt/lgu-canteen/server/index.js
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

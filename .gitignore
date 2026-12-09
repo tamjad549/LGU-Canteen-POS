@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.env
+.env.test
+printer/.env
+printer/state/
+backups/
+*.zip
+.sites-runtime/
+test-results/
+
+printer/config.json

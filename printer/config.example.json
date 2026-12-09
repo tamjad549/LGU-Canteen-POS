@@ -1,0 +1,7 @@
+{
+  "destinations": {
+    "main": { "transport": "tcp", "host": "192.168.1.50", "port": 9100 },
+    "usb": { "transport": "windows", "printerName": "Your Windows thermal printer name" },
+    "test": { "transport": "simulate" }
+  }
+}
