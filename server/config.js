@@ -20,6 +20,9 @@ module.exports = {
       user: process.env.DB_USER || "lgu_app",
       password: process.env.DB_PASSWORD,
       database: process.env.DB_NAME || "lgu_canteen",
+      ssl: process.env.DB_SSL === "true"
+        ? { minVersion: "TLSv1.2", rejectUnauthorized: true }
+        : undefined,
       timezone: "Z",
       dateStrings: true,
       ...(process.env.DB_SSL === "true"
