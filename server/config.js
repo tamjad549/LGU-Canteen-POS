@@ -5,9 +5,7 @@ module.exports = {
   secure: process.env.COOKIE_SECURE === "true",
   secret: process.env.SESSION_SECRET,
   origins: [
-    process.env.APP_ORIGIN ||
-      process.env.RENDER_EXTERNAL_URL ||
-      "http://localhost:3000",
+    process.env.APP_ORIGIN || "http://localhost:3000",
     ...(process.env.ALLOWED_ORIGINS || "").split(","),
   ]
     .map((s) => s.trim())
@@ -25,9 +23,6 @@ module.exports = {
         : undefined,
       timezone: "Z",
       dateStrings: true,
-      ...(process.env.DB_SSL === "true"
-        ? { ssl: { rejectUnauthorized: true } }
-        : {}),
     },
     pool: {
       min: 0,
