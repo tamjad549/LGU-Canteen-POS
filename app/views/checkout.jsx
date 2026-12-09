@@ -414,7 +414,7 @@ export default function Checkout({ boot, reload, notify, online, onError }) {
             ) : (
               <Empty title="Start with a food item">
                 <ShoppingBasket size={32} />
-                <p>Tap an item to add it to this order.</p>
+                <span>Tap an item to add it to this order.</span>
               </Empty>
             )}
           </div>
